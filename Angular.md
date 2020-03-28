@@ -28,6 +28,3 @@ Langkah - langkah :
 • Untuk melihat hasil file index.html yang telah diubah, maka refresh http://localhost:4200/.
 
 
-•Kirim project yang sudah dibuat melalui github
-
-project03
